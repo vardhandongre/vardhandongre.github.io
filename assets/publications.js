@@ -8,6 +8,13 @@
    Ordered newest first within a year; the renderer groups by `year`. */
 window.PUBLICATIONS = [
   {
+    title: "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+    authors: ["Jiayi Zhang", "Xiangbo Gao", "Vardhan Dongre", "Franck Dernoncourt", "Ryan A. Rossi", "Zhengzhong Tu"],
+    venue: "arXiv preprint", year: 2026, type: "preprint", note: "Under submission",
+    thumb: "imgs/pubs/videobanana.gif",
+    links: { paper: "https://arxiv.org/abs/2611.35928", website: "https://jiayizhanga.github.io/VideoBanana/", code: "https://github.com/taco-group/VideoBanana", dataset: "https://huggingface.co/datasets/JiayiZhang14/ChatVE-Bench" }
+  },
+  {
     title: "Trajectory-Level Redirection Attacks on Vision-Language-Action Models",
     authors: ["Gokul Puthumanaillam", "Vardhan Dongre", "Pranay Thangeda", "Hooshang Nayyeri", "Dilek Hakkani-Tür", "Melkior Ornik"],
     equal: ["Gokul Puthumanaillam", "Vardhan Dongre"],
