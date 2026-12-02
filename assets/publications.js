@@ -15,10 +15,17 @@ window.PUBLICATIONS = [
     links: { paper: "https://arxiv.org/abs/2611.35928", website: "https://jiayizhanga.github.io/VideoBanana/", code: "https://github.com/taco-group/VideoBanana", dataset: "https://huggingface.co/datasets/JiayiZhang14/ChatVE-Bench" }
   },
   {
+    title: "Joint and Cross-Modal Video-Audio Generation and Editing: A Unified Formulation and Design Taxonomy",
+    authors: ["Abhinav Sharma", "Sai Karthik Navuluru", "Wang Wei", "Daksh Dangi", "Xiangbo Gao", "Li Li", "Bo Ni", "Vardhan Dongre", "Junda Wu", "Xiyang Hu", "Jiuxiang Gu", "Seunghyun Yoon", "Tong Yu", "Chien Van Nguyen", "Mohamed Elmoghany", "Nedim Lipka", "Hoda Eldardiry", "Hongjie Chen", "Tyler Derr", "Thien Huu Nguyen", "Zhengzhong Tu", "Nesreen K. Ahmed", "Franck Dernoncourt", "Ryan A. Rossi"],
+    venue: "arXiv preprint", year: 2026, type: "preprint",
+    thumb: "imgs/pubs/joint-video-audio.jpg",
+    links: { paper: "https://arxiv.org/abs/2609.34381" }
+  },
+  {
     title: "Trajectory-Level Redirection Attacks on Vision-Language-Action Models",
     authors: ["Gokul Puthumanaillam", "Vardhan Dongre", "Pranay Thangeda", "Hooshang Nayyeri", "Dilek Hakkani-Tür", "Melkior Ornik"],
     equal: ["Gokul Puthumanaillam", "Vardhan Dongre"],
-    venue: "CoRL 2026", venueShort: "CoRL", year: 2026, type: "conference", selected: true,
+    venue: "Conference on Robot Learning (CoRL) 2026", venueShort: "CoRL", year: 2026, type: "conference", selected: true,
     thumb: "imgs/pubs/vla-redirection.gif",
     links: { paper: "https://arxiv.org/abs/2606.12978", website: "https://vardhandongre.github.io/traj-attack-vla/" }
   },
