@@ -39,7 +39,7 @@ window.PUBLICATIONS = [
   {
     title: "AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management",
     authors: ["Chi Gui", "Junwen Zheng", "Ritwik Nigam", "Qianlan Yang", "Meagan Lang", "Vardhan Dongre", "Jeremiah Barr", "Yu-Xiong Wang", "Vikram S. Adve"],
-    venue: "NeurIPS 2026, Evaluations & Datasets (E&D) Track", venueShort: "NeurIPS", year: 2026, type: "conference",
+    venue: "NeurIPS 2026, Evaluations & Datasets (E&D) Track", venueShort: "NeurIPS", year: 2026, type: "conference", selected: true,
     thumb: "imgs/pubs/agrimanager.jpg",
     links: { paper: "https://arxiv.org/abs/2611.28844", website: "https://agrimanager-framework.github.io/" }
   },
